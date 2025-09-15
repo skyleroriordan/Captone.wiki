@@ -18,13 +18,13 @@ In the scope of this project, we will build and evaluate an Ansible-automated Ng
 * Produce documentation:: hardening checklsit and runbook
 
 ### References
-Mozilla. Server Side TLS / SSL Configuration Generator. [https://ssl-config.mozilla.org/]
+Mozilla. _Server Side TLS / SL Configuration Generator_. https://ssl-config.mozilla.org/
 
-Let’s Encrypt. Getting Started (ACME client recommendation: Certbot). 
-[Let's Encrypt](https://letsencrypt.org/getting-started/
+Let’s Encrypt. _Getting Started (ACME client recommendation: Certbot) __https://letsencrypt.org/getting-started/
+
 OWASP® ModSecurity Core Rule Set. CRS Documentation. [https://coreruleset.org/docs/]=
 
-[CRS Project](https://coreruleset.org/docs/
+CRS Project (https://coreruleset.org/docs/)
 
 U.S. Government. HTTP Strict Transport Security (HSTS) Guidance. [https://https.cio.gov/hsts/](https://https.cio.gov/hsts/
 
