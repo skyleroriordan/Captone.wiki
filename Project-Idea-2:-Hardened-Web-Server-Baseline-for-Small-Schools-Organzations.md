@@ -24,7 +24,7 @@ Let’s Encrypt. _Getting Started (ACME client recommendation: Certbot) __https:
 
 OWASP® ModSecurity Core Rule Set. CRS Documentation. https://coreruleset.org/docs/
 
-U.S. Government. _HTTP Strict Transport Security (HSTS) Guidance_ /https.cio.gov/hsts/
+U.S. Government. _HTTP Strict Transport Security (HSTS) Guidance_ https://https.cio.gov/hsts/
 
 Wazuh._ User Manual (Log Data Collection, Agent Configuration _https://documentation.wazuh.com/current/user-manual/index.html
 
