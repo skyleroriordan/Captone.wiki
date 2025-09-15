@@ -6,3 +6,16 @@ Small K-12 schools and nonprofits often run ad-hoc web servers with weak TLS and
 
 ### Proposed Solution
 
+Build an Nginx server automated with Ansible that enables TLS 1.3, ModSecurity + OWASP, HSTS/OCSP stapling, rate limiting, secure headers (X-Frame options, CSP, etc.), log shipping to Wazuh, and basic alerting (email and/or Slack). 
+
+### Scope
+
+* Ansible roles to install/configure Nginx, Certbot, ModSecurity + OWASP; systemd hardening; log rotation.
+
+* Sample site and security scans (sslscan/testssl.sh).
+
+* Wazuh agent setup + rules to surface web attack patterns; dashboards (Kibana/Opensearch).
+
+* Documentation: runbook, baseline benchmarks (before/after).
+
+### References
