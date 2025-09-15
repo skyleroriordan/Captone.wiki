@@ -2,7 +2,7 @@
 
 ## Project Ideas
 
-[text](url)
+[Project 1](url)
 
-[text](url)
+[Project 2] (https://github.com/skyleroriordan/Captone/wiki/Project-Idea-2:-Hardened-Web-Server-Baseline-for-Small-Schools-Organzations)
 
