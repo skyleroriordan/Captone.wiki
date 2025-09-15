@@ -22,11 +22,9 @@ Mozilla. _Server Side TLS / SL Configuration Generator_. https://ssl-config.mozi
 
 Let’s Encrypt. _Getting Started (ACME client recommendation: Certbot) __https://letsencrypt.org/getting-started/
 
-OWASP® ModSecurity Core Rule Set. CRS Documentation. [https://coreruleset.org/docs/]=
+OWASP® ModSecurity Core Rule Set. CRS Documentation. https://coreruleset.org/docs/
 
-CRS Project (https://coreruleset.org/docs/)
+U.S. Government. _HTTP Strict Transport Security (HSTS) Guidance_ /https.cio.gov/hsts/
 
-U.S. Government. HTTP Strict Transport Security (HSTS) Guidance. [https://https.cio.gov/hsts/](https://https.cio.gov/hsts/
-
-Wazuh. User Manual (Log Data Collection, Agent Configuration [https://documentation.wazuh.com/current/user-manual/index.html]
+Wazuh._ User Manual (Log Data Collection, Agent Configuration _https://documentation.wazuh.com/current/user-manual/index.html
 
