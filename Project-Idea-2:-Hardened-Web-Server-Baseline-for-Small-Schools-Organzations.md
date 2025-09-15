@@ -20,7 +20,7 @@ In the scope of this project, we will build and evaluate an Ansible-automated Ng
 ### References
 Mozilla. _Server Side TLS / SL Configuration Generator_. https://ssl-config.mozilla.org/
 
-Let’s Encrypt. _Getting Started (ACME client recommendation: Certbot) __https://letsencrypt.org/getting-started/
+Let’s Encrypt. _Getting Started (ACME client recommendation: Certbot) __ https://letsencrypt.org/getting-started/
 
 OWASP® ModSecurity Core Rule Set. CRS Documentation. https://coreruleset.org/docs/
 
