@@ -5,3 +5,5 @@ Welcome to the Captone wiki!
 [Project 2](https://github.com/skyleroriordan/Captone/wiki/Project-Idea-2:-Hardened-Web-Server-Baseline-for-Small-Schools-Organzations)
 
 [Literature Review](https://github.com/skyleroriordan/Captone/wiki/Literature-Review)
+
+[Methodology Draft](https://github.com/skyleroriordan/Captone/wiki/Methodology-Draft)
