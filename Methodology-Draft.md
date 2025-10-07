@@ -20,10 +20,13 @@ Several Kali Accounts will be used
 ***
 
 ### Hardware Setup
+Create an Ethernet cable from scratch. Boot Kali from usb onto Pis
 
 ### Challenge One
+simple cat of the file
 
 ### Challenge Two
+
 
 ### Challenge Three
 
