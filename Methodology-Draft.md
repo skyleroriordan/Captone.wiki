@@ -1,9 +1,11 @@
 ### Methodology Draft
 
-Note: each challenge will be filled out as we work.
+Note: Each challenge will be filled out as we work.
+
+***
+
 
 ### Environment
-
 4 Raspberry Pis that are using a bootable Kali on a USB. Exact versions will be provided in the Methodology. One Pi will be used as the target.
 
 ### Accounts
@@ -14,6 +16,8 @@ Several Kali Accounts will be used
 - One root account that is the user's goal to gain access to via CTF (Capture the Flag) challenges
 
 ### Environment Diagram
+
+***
 
 ### Hardware Setup
 
@@ -26,6 +30,10 @@ Several Kali Accounts will be used
 ### Challenge Four
 
 ### Challenge Four
+
+
+***
+
 
 ### Post Cyber Games
 A guide to replicate our capstone, along with all the tools, information, resources, and results/research, will be published. This way, people can see our work, understand our ideas, and also try this out for themselves. People can also expand upon this project using our documentation as a starting point or jump-start.
