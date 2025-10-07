@@ -1,6 +1,6 @@
 ### Methodology Draft
 
-Note: Each challenge will be filled out as we work.
+Note: Each challenge, as well as the diagram, will be filled out as we work.
 
 ***
 
@@ -29,7 +29,7 @@ Several Kali Accounts will be used
 
 ### Challenge Four
 
-### Challenge Four
+### Challenge five
 
 
 ***
