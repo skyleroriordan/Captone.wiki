@@ -28,7 +28,7 @@ Part 2:
 Students are going to be setting up Kali on a Raspberry Pi, The Raspberry Pi and bootable Kali will be provided. Once this is done, they can begin the software part of the challenge and begin with challenge one. 
 
 ### Challenge One
-The password will be stored in a file named creds.txt, which will be located in a directory, so players will need to use the findcommandd. 
+The password will be stored in a file named creds.txt, which will be located in a directory, so players will need to use the find command. 
 
 ### Challenge Two
 
