@@ -1,6 +1,6 @@
 ### Methodology Draft
 
-Note: Each challenge, as well as the diagram, will be filled out as we work.
+Note: Each challenge, as well as the diagram, will be filled out as we work. More challenges will be added as we work.
 
 ***
 
