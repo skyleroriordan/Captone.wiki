@@ -20,10 +20,10 @@ Several Kali Accounts will be used
 ***
 
 ### Hardware Setup
-Create an Ethernet cable from scratch. Boot Kali from usb onto Pis
+Create an Ethernet cable from scratch. Boot Kali from USB onto Pis.
 
 ### Challenge One
-simple cat of the file
+simple cat of the file.
 
 ### Challenge Two
 
@@ -39,4 +39,4 @@ simple cat of the file
 
 
 ### Post Cyber Games
-A guide to replicate our capstone, along with all the tools, information, resources, and results/research, will be published. This way, people can see our work, understand our ideas, and also try this out for themselves. People can also expand upon this project using our documentation as a starting point or jump-start.
+A guide to replicate our capstone, including all the tools, information, resources, and research results, will be published. This way, people can see our work, understand our ideas, and also try this out for themselves. People can also expand upon this project using our documentation as a starting point or jump-start.
