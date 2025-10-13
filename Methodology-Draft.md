@@ -31,12 +31,13 @@ Students are going to be setting up Kali on a Raspberry Pi. The Raspberry Pi and
 The password will be stored in a file named creds.txt, located in a directory, so players will need to use the find command. 
 
 ### Challenge Two
-The password will be in one of the fifteen files that are in a directory. All of the files will have the text "wrong file, try again" besides the actual file that has the password. Using the word count command you can save time and instantly find this file. Otherwise you could just cat them one by one, but using the word count command will be much for beneficial for this challenge.
+The password will be in one of the fifteen files in the directory. All of the files will have the text "wrong file, try again" besides the actual file that has the password. Using the word count command, you can save time and instantly find this file. Otherwise, you could just cat them one by one, but using the word count command will be much more beneficial for this challenge.
 
 ### Challenge Three
-The password will be in a hidden file for this challenge. There will be a directory which will have two files. One file is called InHere, and the other one is called ActuallyInHere. If you run the ls command it will only show the one file, but if you run ls -a it will reveal the hidden file which will contain the password to move onto the next challenge.
+The password will be in a hidden file for this challenge. There will be a directory with two files. One file is called InHere, and the other one is called ActuallyInHere. If you run the ls command, it will only show one file. However, running ls -a will reveal the hidden file, which contains the password to move on to the next challenge.
 
 ### Challenge Four
+The password will be in a file that has been tarred and zipped multiple times and must be decompressed to be readable.
 
 ### Challenge five
 
