@@ -37,7 +37,7 @@ The password will be in one of the fifteen files in the directory. All of the fi
 The password will be in a hidden file for this challenge. There will be a directory with two files. One file is called InHere, and the other one is called ActuallyInHere. If you run the ls command, it will only show one file. However, running ls -a will reveal the hidden file, which contains the password to move on to the next challenge.
 
 ### Challenge Four
-The password will be in a file that has been tarred and zipped multiple times and must be decompressed to be readable.
+The password will be in a file that has been tarred and zipped multiple times and must be decompressed to be readable. Commands such as `tar -xvf filename.tar` and `tar -zxvf filename.tar.gz` will be used. 
 
 ### Challenge five
 
