@@ -40,7 +40,7 @@ The password will be in a hidden file for this challenge. There will be a direct
 The password will be in a file that has been tarred and zipped multiple times and must be decompressed to be readable. Commands such as `tar -xvf filename.tar` and `tar -zxvf filename.tar.gz` will be used. 
 
 ### Challenge five
-The password is going to be written out in binary. We are going to purposely space it out in groups of 4 with dashes being connected, and spaces indicating it is a separate set of 4. Students can then decide if they want to convert the password directly from binary to ASCII to get the password, or use HEX and convert from Binary -> Hex -> ASCII.
+The password is going to be written out in binary. We are going to purposely space it out in groups of 4, with dashes connecting the groups and spaces indicating a separate set of 4. Students can then decide if they want to convert the password directly from binary to ASCII to get the password, or use HEX and convert from Binary-Hex-ASCII.
 
 ***
 
