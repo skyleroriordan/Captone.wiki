@@ -25,10 +25,10 @@ Part 1:
 Students are going to be creating an ethernet cable from scratch in order to kick off this challenge. A guide video will be created that has a step-by-step guide into making the cable. Once created they will be tested, and if the cable passes the tester, only then will be able to move on to setting up their Kali using a Raspberry Pi. Otherwise, the Students will have to make another wire and start from scratch. 
 
 Part 2:
-Students are going to be setting up Kali on a Raspberry Pi, The Raspberry Pi and bootable Kali will be provided. Once this is done they can begin the software part of the challenge and begin with challenge one. 
+Students are going to be setting up Kali on a Raspberry Pi, The Raspberry Pi and bootable Kali will be provided. Once this is done, they can begin the software part of the challenge and begin with challenge one. 
 
 ### Challenge One
-The password will be stored in a file named creds.txt, which will be located in a directory, so players will need to use the find function. 
+The password will be stored in a file named creds.txt, which will be located in a directory, so players will need to use the findcommandd. 
 
 ### Challenge Two
 
