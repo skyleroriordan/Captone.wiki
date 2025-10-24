@@ -5,7 +5,7 @@
 Before attempting to do this make sure you have the following:
 
 * A fully setup & operational Raspberry Pi (We used the model 5, but you can use any) - (Specs were 64gb storage & 8gb RAM)
-* A device or laptop that as a Micro-SD port (We used a laptop)
+* A device or laptop that as a Micro-SD port (We used a laptop) - (You can also use an adapter which is a USB that has a micro-SD port. These typcially come in Raspberry Pi Kits! :) 
 
 ### Steps
 
@@ -54,3 +54,19 @@ Before attempting to do this make sure you have the following:
 <img width="837" height="1261" alt="one13" src="https://github.com/user-attachments/assets/4eb764ea-f4a5-4b4f-9e03-4709e582fdc2" />
 
 12. You can then hit continue, close out the imager, and remove the Micro-SD card and put into your Micro-SD card. At this point you should turn on your Raspberry Pi, and it should be a Kali OS!
+
+### Proof
+
+Just to see what it would look like here are some images of our successful installation/Configuration.
+
+What it looks like while loading: 
+
+![1000013036](https://github.com/user-attachments/assets/8fff0ac4-3895-4f6e-811d-bae43c1615a2)
+
+Login :)
+
+![1000013039](https://github.com/user-attachments/assets/d8b96f0b-7536-478f-b07c-a15b960e0b9e)
+
+WE ARE IN!!!
+
+![1000013038](https://github.com/user-attachments/assets/574ac5b1-62ed-4bf4-bf8e-4ac91da40bd2)
