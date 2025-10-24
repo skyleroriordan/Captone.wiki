@@ -63,7 +63,7 @@ What it looks like while loading:
 
 ![1000013036](https://github.com/user-attachments/assets/8fff0ac4-3895-4f6e-811d-bae43c1615a2)
 
-Login :)
+Login :) (If you edited your settings, and you set the same username and password as me then they both should be kali)
 
 ![1000013039](https://github.com/user-attachments/assets/d8b96f0b-7536-478f-b07c-a15b960e0b9e)
 
