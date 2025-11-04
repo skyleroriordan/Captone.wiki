@@ -52,6 +52,7 @@ In /home/encode_challenge/, there will be one file, note.txt, that appears to be
 The challenge account’s home directory will contain a hidden .ssh directory with an id_rsa private key. Students can get to the next challenge using` ssh -i ~/.ssh/id_rsa nine@host`
 
 ###  Challenge Nine
+The password is stored in /home/secret.txt, but the contents are clearly shifted (e.g., “Cnffjbeq vf FRPERG”). Students must recognize it as Caesar/ROT13 and either use `tr, rot13`
 
 ###  Challenge Ten
 
