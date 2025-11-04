@@ -49,6 +49,7 @@ The password will be hidden in one of several log files in /var/log/cybergames/.
 In /home/encode_challenge/, there will be one file, note.txt, that appears to be random garbage. The content is actually a Base64-encoded string containing the password. `base64 -d`must be used to decode the password.
 
 ###  Challenge Eight
+The challenge account’s home directory will contain a hidden .ssh directory with an id_rsa private key. Students can get to the next challenge using` ssh -i ~/.ssh/id_rsa nine@host`
 
 ###  Challenge Nine
 
