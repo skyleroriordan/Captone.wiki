@@ -52,9 +52,12 @@ In /home/encode_challenge/, there will be one file, note.txt, that appears to be
 The challenge account’s home directory will contain a hidden .ssh directory with an id_rsa private key. Students can get to the next challenge using` ssh -i ~/.ssh/id_rsa nine@host`
 
 ###  Challenge Nine
-The password is stored in /home/secret.txt, but the contents are clearly shifted (e.g., “Cnffjbeq vf FRPERG”). Students must recognize it as Caesar/ROT13 and either use `tr, rot13`
+The password is stored in /home/secret.txt, but the contents are clearly shifted (e.g., “Cnffjbeq vf FRPERG”).  Use Caesar/ROT13 and either use `tr, rot13`
 
 ###  Challenge Ten
+One Raspberry Pi will be running a simple TCP service on a non-standard port (e.g., nc -lvp 4444 with a banner that prints the flag). Use nmap to discover the listening port.
+Connect with nc <target_ip> <port> to receive the password.
+
 
 ###  Challenge Eleven
 
