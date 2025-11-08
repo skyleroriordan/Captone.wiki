@@ -1,1 +1,1 @@
-This week, we created a table on our methodology page that summarizes the different knowledge required for our challenges. 
+This week, we created a table on our methodology page that summarizes the different knowledge required for our challenges. See [Methodology-Draft](https://github.com/skyleroriordan/Captone/wiki/Methodology-Draft)
