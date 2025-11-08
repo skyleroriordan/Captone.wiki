@@ -6,7 +6,7 @@ Note: We will add more challenges, expand upon them, and fill out the diagram as
 
 
 ### Environment
-4 Raspberry Pis that are using a bootable Kali on a USB. Exact versions will be provided in the Methodology. One Pi will be used as the target.
+4 Raspberry Pis that are using Kali on a microSD. Exact versions will be provided in the Methodology. One Pi will be used as the target.
 
 ### Accounts
 Several Kali Accounts will be used
@@ -58,8 +58,6 @@ The password is stored in /home/secret.txt, but the contents are clearly shifted
 One Raspberry Pi will be running a simple TCP service on a non-standard port (e.g., nc -lvp 4444 with a banner that prints the flag). Use nmap to discover the listening port.
 Connect with nc <target_ip> <port> to receive the password.
 
-
-###  Challenge Eleven
 
 ***
 
