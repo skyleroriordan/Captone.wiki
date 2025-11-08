@@ -1,0 +1,1 @@
+This week, we created a table on our methodology page that summarizes the different knowledge required for our challenges. 
