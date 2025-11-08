@@ -8,6 +8,8 @@ Note: We will add more challenges, expand upon them, and fill out the diagram as
 ### Environment
 4 Raspberry Pis that are using Kali on a microSD. Exact versions will be provided in the Methodology. One Pi will be used as the target.
 
+***
+
 ### Accounts
 Several Kali Accounts will be used
 
@@ -58,9 +60,25 @@ The password is stored in /home/secret.txt, but the contents are clearly shifted
 One Raspberry Pi will be running a simple TCP service on a non-standard port (e.g., nc -lvp 4444 with a banner that prints the flag). Use nmap to discover the listening port.
 Connect with nc <target_ip> <port> to receive the password.
 
+***
+### Knowledge Table
+| Knowelege | Challege(s) |
+| --------- | ----------- |
+| Basic Linux CLI navigation (cd, ls, pwd, relative/absolute paths | 1,2,3,6,7,8,9 |
+| Searching for files with find | 1 |
+| Reading and comparing file contents (cat, less, head, tail) | 2,3,6,7,9 |
+| Using wc to triage files | 3,8 |
+| Working with compressed archives (tar, .tar.gz, extract options) | 4 |
+| Number systems and text representation (binary, hex, ASCII) | 5 |
+| Basic log analysis and pattern searching (log locations, grep, keywords) | 6 |
+| Encoding/decoding data with Base64 (base64 -d) | 7 |
+| SSH fundamentals and key-based authentication (.ssh, id_rsa, ssh -i) | 8 |
+| Simple classical ciphers (Caesar/ROT13) and using tr/rot13 tools | 9 |
+| Basic network scanning and service discovery (nmap, ports, TCP) | 10 |
+| Using netcat as a simple client to interact with services (nc <ip> <port>) | 10 |
+
 
 ***
-
 
 ### Post Cyber Games
 A guide to replicate our capstone, along with all the tools, information, resources, and results/research, will be published. This way, people can see our work, understand our ideas, and also try this out for themselves. People can also expand upon this project using our documentation as a starting point or jump-start.
