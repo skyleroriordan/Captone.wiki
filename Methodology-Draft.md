@@ -60,6 +60,26 @@ The password is stored in /home/secret.txt, but the contents are clearly shifted
 One Raspberry Pi will be running a simple TCP service on a non-standard port (e.g., nc -lvp 4444 with a banner that prints the flag). Use nmap to discover the listening port.
 Connect with nc <target_ip> <port> to receive the password.
 
+### Challenge Eleven
+
+### Challenge Twelve
+
+### Challenge Thirteen
+
+### Challenge Fourteen
+
+### Challenge Fifteen
+
+### Challenge Sixteen
+
+### Challenge Seventeen
+
+### Challenge Eighteen
+
+### Challenge Nineteen
+
+### Challenge Twenty
+
 ***
 ### Knowledge Table
 | Knowelege | Challege(s) |
