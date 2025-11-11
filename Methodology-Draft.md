@@ -72,13 +72,6 @@ Connect with nc <target_ip> <port> to receive the password.
 
 ### Challenge Sixteen
 
-### Challenge Seventeen
-
-### Challenge Eighteen
-
-### Challenge Nineteen
-
-### Challenge Twenty
 
 ***
 ### Knowledge Table
