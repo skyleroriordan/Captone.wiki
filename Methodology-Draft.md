@@ -5,7 +5,11 @@
 
 
 ### Environment
-2 Raspberry Pis running Kali on a microSD card. Exact versions will be provided in the Methodology. One Pi will be used as the target.
+2 Raspberry Pis running Kali on a microSD card. One Pi will serve as the target while the other Pi servers as the pentester
+
+2 Raspberry Pi's running Kali on a microSD card.
+Exact Device: Raspberry Pi 5
+Exact Kali: Kali Linux ARM Image
 
 ***
 
@@ -13,8 +17,9 @@
 Several Kali Accounts will be used
 
 - One account per challenge will be created
-- A general user account will be created for each Raspberry Pi
-- One root account that is the user's goal to gain access to via CTF (Capture the Flag) challenges
+- A general user account will be created for Pen tester's Pi
+- A admin account will be created on the target Pi
+- A root account that is the pen tester's goal to gain access to via CTF (Capture the Flag) challenges on the target Pi.
 
 ### Environment Diagram
 
