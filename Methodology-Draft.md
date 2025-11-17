@@ -61,11 +61,13 @@ One Raspberry Pi will be running a simple TCP service on a non-standard port (e.
 Connect with nc <target_ip> <port> to receive the password.
 
 ### Challenge Eleven
-There are going to be five text documents on the actual desktop. Opening one of these will contain a URL, and when opened there will be the password. This challenge is simple and is implemented to see how much curiosity students have as it will be there from the very beginning, and the last three challenges are going to be the hardest ones.
+There will be five text documents on the actual desktop. Opening one of these will reveal a URL, and when opened, the password will appear. This challenge is simple and is meant to gauge students' curiosity, as it will be there from the very beginning, and the last three challenges will be the hardest.
 
 ### Challenge Twelve
+The student will find a network capture file called traffic.pcap. The capture will include several connections, but at least one will use a simple, clear-text protocol such as HTTP, FTP, or Telnet. In that traffic, either the credentials or the response body will contain the password. To solve the challenge, the student will open the PCAP in Wireshark.
 
 ### Challenge Thirteen
+
 
 ### Challenge Fourteen
 
