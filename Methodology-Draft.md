@@ -61,6 +61,7 @@ One Raspberry Pi will be running a simple TCP service on a non-standard port (e.
 Connect with nc <target_ip> <port> to receive the password.
 
 ### Challenge Eleven
+There are going to be five text documents on the actual desktop. Opening one of these will contain a URL, and when opened there will be the password. This challenge is simple and is implemented to see how much curiosity students have as it will be there from the very beginning, and the last three challenges are going to be the hardest ones.
 
 ### Challenge Twelve
 
