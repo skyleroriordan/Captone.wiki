@@ -68,9 +68,6 @@ The student will find a network capture file called traffic.pcap. The capture wi
 ### Challenge Thirteen
 For this challenge, a file named README.txt says something like “Admins always forget what they typed…”  The trick is that the previous admin accidentally echoed the password on the command line while testing, so it ended up saved in the shell history. The student will need to think to inspect hidden files in the home directory, open .bash_history, and scroll through the past commands. Somewhere in that file, there will be a command like echo NEXT_LEVEL_PASSWORD > password.txt or a mistyped SSH line that includes the cleartext password right after the username.
 
-### Challenge Fourteen
-
-
 ***
 ### Knowledge Table
 | Knowelege | Challege(s) |
