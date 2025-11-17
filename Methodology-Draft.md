@@ -5,10 +5,11 @@
 
 
 ### Environment
-2 Raspberry Pis running Kali on a microSD card. One Pi will serve as the target while the other Pi servers as the pentester
 
-2 Raspberry Pi's running Kali on a microSD card.
+* 2 Raspberry Pi's running Kali on a microSD card.
+
 Exact Device: Raspberry Pi 5
+
 Exact Kali: Kali Linux ARM Image
 
 ***
