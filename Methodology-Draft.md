@@ -23,6 +23,7 @@ Several Kali Accounts will be used
 - A root account that is the pen tester's goal to gain access to via CTF (Capture the Flag) challenges on the target Pi.
 
 ### Environment Diagram
+<img width="876" height="652" alt="{A5444D0A-1703-4059-B275-4BDB2B8FD32B}" src="https://github.com/user-attachments/assets/f34119f8-8ebc-4ebf-af4d-266b198d9e3e" />
 
 ***
 
