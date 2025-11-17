@@ -1,9 +1,4 @@
-### Methodology Draft
-
-Note: We will add more challenges, expand upon them, and fill out the diagram as we work. 
-
-***
-
+### Methodology
 
 ### Environment
 4 Raspberry Pis that are using Kali on a microSD. Exact versions will be provided in the Methodology. One Pi will be used as the target.
