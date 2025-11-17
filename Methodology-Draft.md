@@ -6,7 +6,7 @@
 
 ### Environment
 
-* 2 Raspberry Pi's running Kali on a microSD card.
+2 Raspberry Pi's running Kali on a microSD card.
 
 Exact Device: Raspberry Pi 5
 
