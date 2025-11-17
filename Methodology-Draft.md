@@ -5,7 +5,7 @@
 
 
 ### Environment
-4 Raspberry Pis that are using Kali on a microSD. Exact versions will be provided in the Methodology. One Pi will be used as the target.
+2 Raspberry Pis running Kali on a microSD card. Exact versions will be provided in the Methodology. One Pi will be used as the target.
 
 ***
 
