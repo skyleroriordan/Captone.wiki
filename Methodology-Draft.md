@@ -98,5 +98,7 @@ For this challenge, a file named README.txt says something like “Admins always
 
 ***
 
-### Post Cyber Games
+### Post Project/Cyber Games
 A guide to replicate our capstone, along with all the tools, information, resources, and results/research, will be published. This way, people can see our work, understand our ideas, and also try this out for themselves. People can also expand upon this project using our documentation as a starting point or jump-start.
+
+This project can potentially also be converted into a one credit class if a bit more content was provided, or serve as a one credit class for high school students who are trying to earn credits early.
