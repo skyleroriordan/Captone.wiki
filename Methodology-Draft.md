@@ -68,10 +68,6 @@ Connect with nc <target_ip> <port> to receive the password.
 
 ### Challenge Fourteen
 
-### Challenge Fifteen
-
-### Challenge Sixteen
-
 
 ***
 ### Knowledge Table
