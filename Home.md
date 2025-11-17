@@ -6,7 +6,7 @@ Welcome to the wiki for our Capstone project
 
 [Literature Review](https://github.com/skyleroriordan/Captone/wiki/Literature-Review)
 
-[Methodology](https://github.com/skyleroriordan/Captone/wiki/Methodology-Draft)
+[Methodology](https://github.com/skyleroriordan/Captone/wiki/Methodology)
 
 [Progress Report 1](https://github.com/skyleroriordan/Captone/wiki/Progress-Report-1)
 
