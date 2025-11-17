@@ -4,29 +4,37 @@
 
 The whole point of the page is to be mapping out what we are going to be doing next semester. This way there is no guessing, and we know what needs to be getting done in each and every given week. 
 
+List of things that need to get done
+* Create instructions on how to build an ethernet cable + documentation + testing
+* Finish all of the challenges on the target Pi
+* Create webpages using Apache on both Pi's
+* Create a google form and begin recruiting people to participate in this capstone
+* Create a document explaining everything from the purpose of the challenges, things to know that are helpful, and what you can potentially learn.
+* Demo the project before implementation
+* Create backup ethernet cables
+* More to come
 ### Week 1
 
-Creating instructions on how to create an ethernet cable + testing
+Create instructions on how to build an ethernet cable + documentation + testing
 
 ### Week 2
 
-Create webpages on the Raspberry Pi's for the challenges
+Create webpages using Apache on both Pi's
 
 ### Week 3
 
-Create challenges 1-5 + testing
+
 
 ### Week 4
 
-Create challenges 6-10 + testing
+
 
 ### Week 5
 
-Create Challenges 11-14 + testing
+
 
 ### Week 6
 
-Create an informative document about our project along with creating a google form to begin getting applicants for this challenge
 
 ### Week 7
 
