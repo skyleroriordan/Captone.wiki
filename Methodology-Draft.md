@@ -1,5 +1,9 @@
 ### Methodology
 
+
+***
+
+
 ### Environment
 4 Raspberry Pis that are using Kali on a microSD. Exact versions will be provided in the Methodology. One Pi will be used as the target.
 
