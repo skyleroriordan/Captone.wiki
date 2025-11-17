@@ -5,55 +5,40 @@ The whole point of the page is to be mapping out what we are going to be doing n
 ### Week 1
 
 
-### Week 1
+### Week 2
 
 
-### Week 1
+### Week 3
 
 
-### Week 1
+### Week 4
 
 
-### Week 1
+### Week 5
 
 
-### Week 1
+### Week 6
 
 
-### Week 1
+### Week 7
 
 
-### Week 1
+### Week 8
 
 
-### Week 1
+### Week 9
 
 
-### Week 1
+### Week 10
 
 
-### Week 1
+### Week 11-12
 
 
-### Week 1
+### Week 13-14
 
 
-### Week 1
+### Week 15
 
 
-### Week 1
 
-
-### Week 1
-
-
-### Week 1
-
-
-### Week 1
-
-
-### Week 1
-
-
-### Week 1
