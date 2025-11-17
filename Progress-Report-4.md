@@ -1,0 +1,1 @@
+We finished developing all of the challenges for our capstone, along with beginning a timeline of things that need to be done for next semester in order to finish this capstone.
