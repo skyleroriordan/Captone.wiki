@@ -19,13 +19,30 @@ OS: Kali Linux ARM Image for the Raspberry Pi 64-bit
 <img width="568" height="438" alt="{2E983834-5AC7-46B6-A344-8CE7B45758F2}" src="https://github.com/user-attachments/assets/28309ba2-e793-4864-8e7b-f1d570be32a6" />
 
 
-### Accounts
-Several Kali Accounts will be used
 
-- One account per challenge will be created
-- A general user account will be created for Pen tester's Pi
-- A admin account will be created on the target Pi
-- A root account that is the pen tester's goal to gain access to via CTF (Capture the Flag) challenges on the target Pi.
+### Account Table
+
+| Account-Name | Password | Home-Pi |
+| ------------ | -------- | ------- |
+| Kali | Kali | Attacker-Pi |
+| zero | zero | Target-Pi |
+| one | -------- | Target-Pi |
+| two | -------- | Target-Pi |
+| three | -------- | Target-Pi |
+| four | -------- | Target-Pi |
+| five | -------- | Target-Pi |
+| six | -------- | Target-Pi |
+| seven | -------- | Target-Pi |
+| eight | -------- | Target-Pi |
+| nine | -------- | Target-Pi |
+| ten | -------- | Target-Pi |
+| eleven | -------- | Target-Pi |
+| twelve | -------- | Target-Pi |
+| thirteen | -------- | Target-Pi |
+
+Attacker's will **ONLY** have access to the Attacker's Pi. In order to access accounts on the Target-Pi they will use SSH.
+The **Kali account** is the login information used to sign into the Attacker Pi.
+After the password for thirteen is acquired, they will then be trying to acquire root.
 
 
 ***
