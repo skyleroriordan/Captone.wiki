@@ -21,23 +21,23 @@
 
 ### Account Table
 
-| Account-Name | Password | Home-Pi |
-| ------------ | -------- | ------- |
-| Kali | Kali | Attacker-Pi |
-| zero | zero | Target-Pi |
-| one | -------- | Target-Pi |
-| two | -------- | Target-Pi |
-| three | -------- | Target-Pi |
-| four | -------- | Target-Pi |
-| five | -------- | Target-Pi |
-| six | -------- | Target-Pi |
-| seven | -------- | Target-Pi |
-| eight | -------- | Target-Pi |
-| nine | -------- | Target-Pi |
-| ten | -------- | Target-Pi |
-| eleven | -------- | Target-Pi |
-| twelve | -------- | Target-Pi |
-| thirteen | -------- | Target-Pi |
+| Account-Name | Password | Home-Pi | Acquisition |
+| ------------ | -------- | ------- | --- |
+| Kali | Kali | Attacker-Pi | Given |
+| zero | zero | Target-Pi | Given |
+| one | -------- | Target-Pi | Located on Previous Account |
+| two | -------- | Target-Pi | Located on Previous Account |
+| three | -------- | Target-Pi | Located on Previous Account |
+| four | -------- | Target-Pi | Located on Previous Account |
+| five | -------- | Target-Pi | Located on Previous Account |
+| six | -------- | Target-Pi | Located on Previous Account |
+| seven | -------- | Target-Pi | Located on Previous Account |
+| eight | -------- | Target-Pi | Located on Previous Account |
+| nine | -------- | Target-Pi | Located on Previous Account |
+| ten | -------- | Target-Pi | Located on Previous Account |
+| eleven | -------- | Target-Pi | Located on Previous Account |
+| twelve | -------- | Target-Pi | Located on Previous Account |
+| thirteen | -------- | Target-Pi | Located on Previous Account |
 
 Attacker's will **ONLY** have access to the Attacker's Pi. To access accounts on the Target-Pi, they will use SSH.
 The **Kali account** is the login information used to sign into the Attacker Pi.
