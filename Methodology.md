@@ -116,7 +116,7 @@ For this challenge, a file named README.txt says something like “Admins always
 Students are going to be creating an Ethernet cable from scratch in order to kick off this challenge. A guide video will be created that has a step-by-step guide on making the cable. Once the student has finished making their cable it will be tested for functionality. If the cable is able to support a connection then it means the cable was made properly. If the cable is unable to support a connection, it means there is an issue. Both students have to have a functional cable in order to move on to the second part.
 
 ### Part 2:
-Students are going to be given the Raspberry Pi along with all the wires. Students are going to be plugging everything in accordingly so that they can begin the software part of the challenge. There will be extra wires that are not useful at all. Students will need to figure out what wires they need, and what wires they do not need.
+Students are going to be given the Raspberry Pi along with all the wires. Students are going to be plugging everything in accordingly so that they can begin the software part of the challenge. There will be extra wires that are not useful at all. Students will need to figure out what wires they need, and what wires they do not need. Students will know that they are done with this part once they have the Raspberry Pi up and running along with the login screen to Kali.
 
 
 ***
