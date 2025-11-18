@@ -46,14 +46,6 @@ After the password for thirteen is acquired, they will then try to acquire root.
 
 ***
 
-### Hardware Setup
-
-Part 1: 
-Students are going to be creating an Ethernet cable from scratch in order to kick off this challenge. A guide video will be created that has a step-by-step guide on making the cable. Once created, they will be tested, and if the cable passes the tester, only then will they be able to move on to setting up their Kali using a Raspberry Pi. Otherwise, the Students will have to make another wire and start from scratch. 
-
-Part 2:
-Students are going to be setting up Kali on a Raspberry Pi. The Raspberry Pi with Kali will be provided. Once this is done, they can begin the software part of the challenge and start with challenge one. 
-
 ### Challenge One
 The password will be stored in a file named creds.txt, located in a directory, so players will need to use the `find `command. 
 
@@ -114,6 +106,17 @@ For this challenge, a file named README.txt says something like “Admins always
 | Basic packet capture analysis with Wireshark (open .pcap, filter HTTP/FTP/Telnet, follow stream) | 12 |
 | Understanding hidden files and directories (ls -a, dotfiles like .ssh, .bash_history | 3,8,13 |
 | Inspecting shell history and realizing commands persist in .bash_history | 13 |
+
+
+***
+
+## Hands-On-Learning
+
+### Part 1: 
+Students are going to be creating an Ethernet cable from scratch in order to kick off this challenge. A guide video will be created that has a step-by-step guide on making the cable. Once the student has finished making their cable it will be tested for functionality. If the cable is able to support a connection then it means the cable was made properly. If the cable is unable to support a connection, it means there is an issue. Both students have to have a functional cable in order to move on to the second part.
+
+### Part 2:
+Students are going to be given the Raspberry Pi along with all the wires. Students are going to be plugging everything in accordingly so that they can begin the software part of the challenge. There will be extra wires that are not useful at all. Students will need to figure out what wires they need, and what wires they do not need.
 
 
 ***
