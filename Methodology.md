@@ -6,13 +6,18 @@
 
 ### Environment
 
-2 Raspberry Pi's running Kali on a microSD card.
+2 Raspberry Pis running Kali on a microSD card.
 
-Exact Device: Raspberry Pi 5
+Device Model: Raspberry Pi 5
 
-Exact Kali: Kali Linux ARM Image
+OS: Kali Linux ARM Image for the Raspberry Pi 64-bit
 
 ***
+
+
+### Environment Diagram
+<img width="568" height="438" alt="{2E983834-5AC7-46B6-A344-8CE7B45758F2}" src="https://github.com/user-attachments/assets/28309ba2-e793-4864-8e7b-f1d570be32a6" />
+
 
 ### Accounts
 Several Kali Accounts will be used
@@ -21,12 +26,6 @@ Several Kali Accounts will be used
 - A general user account will be created for Pen tester's Pi
 - A admin account will be created on the target Pi
 - A root account that is the pen tester's goal to gain access to via CTF (Capture the Flag) challenges on the target Pi.
-
-
-***
-
-### Environment Diagram
-<img width="568" height="438" alt="{2E983834-5AC7-46B6-A344-8CE7B45758F2}" src="https://github.com/user-attachments/assets/28309ba2-e793-4864-8e7b-f1d570be32a6" />
 
 
 ***
