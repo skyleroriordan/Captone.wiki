@@ -39,9 +39,9 @@
 | twelve | -------- | Target-Pi |
 | thirteen | -------- | Target-Pi |
 
-Attacker's will **ONLY** have access to the Attacker's Pi. In order to access accounts on the Target-Pi they will use SSH.
+Attacker's will **ONLY** have access to the Attacker's Pi. To access accounts on the Target-Pi, they will use SSH.
 The **Kali account** is the login information used to sign into the Attacker Pi.
-After the password for thirteen is acquired, they will then be trying to acquire root.
+After the password for thirteen is acquired, they will then try to acquire root.
 
 
 ***
