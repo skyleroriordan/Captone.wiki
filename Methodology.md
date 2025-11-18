@@ -6,18 +6,17 @@
 
 ### Environment
 
-2 Raspberry Pis running Kali on a microSD card.
+* 2 Raspberry Pis running Kali on a microSD card.
 
-Device Model: Raspberry Pi 5
+* Device Model: Raspberry Pi 5
 
-OS: Kali Linux ARM Image for the Raspberry Pi 64-bit
-
-***
-
+* OS: Kali Linux ARM Image for the Raspberry Pi 64-bit
 
 ### Environment Diagram
 <img width="568" height="438" alt="{2E983834-5AC7-46B6-A344-8CE7B45758F2}" src="https://github.com/user-attachments/assets/28309ba2-e793-4864-8e7b-f1d570be32a6" />
 
+
+***
 
 
 ### Account Table
