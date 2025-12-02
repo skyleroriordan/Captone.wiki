@@ -88,7 +88,7 @@ For this challenge, a file named README.txt says something like “Admins always
 
 ***
 ### Knowledge Table
-| Knowelege | Challege(s) |
+| Knoweledge | Challege(s) |
 | --------- | ----------- |
 | Basic Linux CLI navigation (cd, ls, pwd, relative/absolute paths | 1,2,3,6,7,8,9,11,12,13|
 | Searching for files with find | 1 |
