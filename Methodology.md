@@ -62,7 +62,7 @@ The password will be in a file that has been tarred and zipped multiple times an
 The password is going to be written out in binary. We are going to purposely space it out in groups of 4, with dashes connecting the groups and spaces indicating a separate set of 4. Students can then have to take the dashes out and convert the password from binary to ASCII.
 
 ### Challenge Six
-The password will be hidden in one of several log files in /var/log/. Most lines will look like regular log entries, but one line somewhere will contain the word SECRET followed by the password. 
+The password will be hidden in one of several log files in /var/log/. Most lines will look like regular log entries, but one line somewhere will contain the words PASSWORD FOR SEVEN followed by the password. 
 
 ###  Challenge Seven
 In /home/encode_challenge/, there will be one file, note.txt, that appears to be random garbage. The content is actually a Base64-encoded string containing the password. `base64 -d`must be used to decode the password.
