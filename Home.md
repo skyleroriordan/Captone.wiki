@@ -9,3 +9,5 @@ Welcome to the wiki for our Capstone project
 [Methodology](https://github.com/skyleroriordan/Captone/wiki/Methodology)
 
 [Progress Reports for Capstone Design](https://github.com/skyleroriordan/Captone/wiki/Progress-Reports-for-Capstone-Design)
+
+[Progress Report Cycle 1](https://github.com/skyleroriordan/Captone/wiki/Progress-Report-Cycle-1)
