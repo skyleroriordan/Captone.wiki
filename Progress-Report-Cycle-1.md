@@ -8,7 +8,7 @@ I decided that the password CTDF-ASCII-12 would be used as the plaintext version
 
 
 ### Challenge 7
-
+For this challenge, I created a file in user six's home directory with the password in base64. Note.txt contains the line _UjNkMHgtOVFtWiFw_. If the student runs the command `base64 -d note.txt `, then it will display the password.
 
 ### Challenge 8
 
