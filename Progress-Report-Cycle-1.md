@@ -14,3 +14,4 @@ For this challenge, I created a file in user six's home directory with the passw
 
 
 ### Challenge 9
+For this challenge, I created a file called .secret.txt which contains the text `Cnffjbeq vf FRPERG`. To get the password the command `tr 'A-Za-z' 'N-ZA-Mn-za-m' < .secret.txt` must be run.
