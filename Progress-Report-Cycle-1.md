@@ -11,7 +11,7 @@ For this challenge, since the password is stored in /var/log, I had to create a 
 For this challenge, I created a file in user six's home directory with the password in base64. Note.txt contains the line _UjNkMHgtOVFtWiFw_. If the student runs the command `base64 -d note.txt `, then it will display the password.
 
 ### Challenge 8
-
+For this challenge the 
 
 ### Challenge 9
-For this challenge, I created a file called .secret.txt which contains the text `Cnffjbeq vf FRPERG`. To get the password the command `tr 'A-Za-z' 'N-ZA-Mn-za-m' < .secret.txt` must be run.
+For this challenge, I created a file called .secret.txt which contains the text `Cnffjbeq vf FRPERG`. To get the password, the command `tr 'A-Za-z' 'N-ZA-Mn-za-m' < .secret.txt` must be run.
