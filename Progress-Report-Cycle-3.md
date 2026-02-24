@@ -9,5 +9,38 @@ To get the password, the user must scan foroprn ports, see that 7788 is open, an
 For this challenge, I created 5 .txt files containing links to different sites. One of the files, todo.txt, contains a link to an Apache server with the password.
 
 ### Challenge Twelve
+To deploy this challenge, I first had to create a web server that would send a password to be captured in Wireshark. These are the commands used:
+
+Create a protected directory:
+`sudo mkdir -p /var/www/html/secret`
+
+`sudo chown -R www-data:www-data /var/www/html/secret`
+
+Created a file that contains the “password”:
+`echo "PASSWORD_FOR_TWELVE=CorrectHorseBatteryStaple42!" | sudo tee /var/www/html/secret/flag.txt >/dev/null`
+
+Enabled Basic Auth:
+`sudo a2enmod auth_basic`
+
+`sudo systemctl restart apache2`
+
+Created an htpasswd user:
+`sudo apt install -y apache2-utils`
+
+`sudo htpasswd -cb /etc/apache2/.htpasswd ctfuser Winter2026PcapPass!`
+
+Added an auth config for the directory:
+`sudo tee /etc/apache2/conf-available/secret-auth.conf >/dev/null <<'EOF'
+<Directory "/var/www/html/secret">
+    AuthType Basic
+    AuthName "Restricted"
+    AuthUserFile /etc/apache2/.htpasswd
+    Require valid-user
+</Directory>
+EOF`
+
+`sudo a2enconf secret-auth`
+
+`sudo systemctl reload apache2`
 
 ### Challenge Thirteen
