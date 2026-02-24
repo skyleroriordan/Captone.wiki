@@ -6,6 +6,7 @@ To get the password, the user must scan foroprn ports, see that 7788 is open, an
 ![IMG_6809](https://github.com/user-attachments/assets/5353993b-4794-4e9f-afd7-11660d147779)
 
 ### Challenge Eleven
+For this challenge, I created 5 .txt files containing links to different sites. One of the files, todo.txt, contains a link to an Apache server with the password.
 
 ### Challenge Twelve
 
