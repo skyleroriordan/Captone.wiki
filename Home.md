@@ -11,3 +11,5 @@ Welcome to the wiki for our Capstone project
 [Progress Reports for Capstone Design](https://github.com/skyleroriordan/Captone/wiki/Progress-Reports-for-Capstone-Design)
 
 [Progress Report Cycle 1](https://github.com/skyleroriordan/Captone/wiki/Progress-Report-Cycle-1)
+
+[Progress Report Cycle 2](https://github.com/skyleroriordan/Captone/wiki/Progress-Report-Cycle-2)
