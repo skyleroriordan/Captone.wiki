@@ -43,5 +43,19 @@ EOF`
 
 `sudo systemctl reload apache2`
 
+start capture: `tcpdump -i etho0 -w /tmp/traffic.pcap`
+
+Then, in another terminal: `curl -u ctfuser:Winter2026PcapPass! http://127.0.0.1/secret/flag.txt`
+
+Stop tcpdump and reload Apache2
+
+Then move the pcap where user eleven can find it: `mv /tmp/traffic.pcap /home/eleven/traffic.pcap`
+
+`chown eleven:eleven traffic.pcap`
+
+`chmod 644 traffic.pcap`
+
+Now, using wireshark the user can find the password in the responce body 
+
 ### Challenge Thirteen
 For the final challengen i
