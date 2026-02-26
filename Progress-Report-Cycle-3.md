@@ -9,7 +9,7 @@ To get the password, the user must scan foroprn ports, see that 7788 is open, an
 For this challenge, I created 5 .txt files containing links to different sites. One of the files, todo.txt, contains a link to an Apache server with the password.
 
 ### Challenge Twelve
-To deploy this challenge, I first had to create a web server that would send a password to be captured in Wireshark. These are the commands used:
+To deploy this challenge, I first had to create a web server that would send a password for capture in Wireshark. These are the commands used:
 
 Create a protected directory:
 `sudo mkdir -p /var/www/html/secret`
@@ -55,7 +55,12 @@ Then move the pcap where user eleven can find it: `mv /tmp/traffic.pcap /home/el
 
 `chmod 644 traffic.pcap`
 
-Now, using wireshark the user can find the password in the responce body 
+Now, using wireshark the user can find the password in the response body 
 
 ### Challenge Thirteen
-For the final challenge I created a note called note.txt which coantians a simple A1Z26 cypher which when decoded reads "Admins always forget what they type"
+For the final challenge, I created a note called note.txt, which contains a simple A1Z26 cypher that, when decoded, reads "Admins always forget what they type."
+
+I then typed out echo NEXTLEVEL_PASSWORD = YOUWINUSMARTFUCK420
+
+The attacker must run the command `cat ~/.bash_history`, which will show the password
+![IMG_6810](https://github.com/user-attachments/assets/71576cc7-5d17-473d-a446-251fba193d23)
