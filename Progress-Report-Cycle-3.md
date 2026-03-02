@@ -6,8 +6,11 @@ To get the password, the user must scan foroprn ports, see that 7788 is open, an
 ![IMG_6809](https://github.com/user-attachments/assets/5353993b-4794-4e9f-afd7-11660d147779)
 
 ### Challenge Eleven
-For this challenge, I created 5 .txt files containing links to different sites. One of the files, todo.txt, contains a link to an Apache server with the password.
+For this challenge, I created 5 .txt files containing links to different sites. One of the files, todo.txt, contains a link to an Apache server with the password. 
 ![IMG_6825](https://github.com/user-attachments/assets/743badee-1213-4e72-8b38-ba76141196af)
+The text file shows that there is a apache server running on the attacker's bo,x which contains a hints page as well as the password
+![IMG_6827](https://github.com/user-attachments/assets/a7ea435d-f090-4885-b026-b6c82d1060e6)
+
 
 ### Challenge Twelve
 To deploy this challenge, I first had to create a web server that would send a password for capture in Wireshark. These are the commands used:
