@@ -1,3 +1,5 @@
+## This progress report is dedicated to challenges ten to thirteen.
+
 ### Challenge Ten
 To deploy this challenge used the following command: `nohup bash -c 'while true; do echo "PASSWORD: NEXT_LEVEL_PASSWORD" | nc -lvnp 7788; done' > /dev/null 2>&1 &
 disown`
