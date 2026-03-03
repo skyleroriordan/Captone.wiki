@@ -14,6 +14,8 @@ The text file shows that there is a apache server running on the attacker's bo,x
 
 ### Challenge Twelve
 To deploy this challenge, I first started the capture using `tcpdump -i eth0 -w traffic5.pcap`
+![IMG_6832](https://github.com/user-attachments/assets/b91ac900-5376-44a0-ad9d-0810dd63aa2f)
+
 
 I then generated some normal traffic: `curl http://example.com`, `ping google.com`, `wget http://neverssl.com`
 
