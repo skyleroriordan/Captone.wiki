@@ -13,51 +13,15 @@ The text file shows that there is a apache server running on the attacker's bo,x
 
 
 ### Challenge Twelve
-To deploy this challenge, I first had to create a web server that would send a password for capture in Wireshark. These are the commands used:
+To deploy this challenge, I first started the capture using `tcpdump -i eth0 -w traffic5.pcap`
 
-Create a protected directory:
-`sudo mkdir -p /var/www/html/secret`
+I then generated some normal traffic: `curl http://example.com`, `ping google.com`, `wget http://neverssl.com`
 
-`sudo chown -R www-data:www-data /var/www/html/secret`
+Then set up a simple HTTP server to leak the cleartext password. `mkdir /tmp/web` `cd /tmp/web` `echo 'Password: CorrectHorseBatteryStaple42!' > index.html` `python3 -m http.server 8080`
 
-Created a file that contains the “password”:
-`echo "PASSWORD_FOR_TWELVE=CorrectHorseBatteryStaple42!" | sudo tee /var/www/html/secret/flag.txt >/dev/null`
+Then on another terminal, I ran `curl http://localhost:8080`
 
-Enabled Basic Auth:
-`sudo a2enmod auth_basic`
-
-`sudo systemctl restart apache2`
-
-Created an htpasswd user:
-`sudo apt install -y apache2-utils`
-
-`sudo htpasswd -cb /etc/apache2/.htpasswd ctfuser Winter2026PcapPass!`
-
-Added an auth config for the directory:
-`sudo tee /etc/apache2/conf-available/secret-auth.conf >/dev/null <<'EOF'
-<Directory "/var/www/html/secret">
-    AuthType Basic
-    AuthName "Restricted"
-    AuthUserFile /etc/apache2/.htpasswd
-    Require valid-user
-</Directory>
-EOF`
-
-`sudo a2enconf secret-auth`
-
-`sudo systemctl reload apache2`
-
-start capture: `tcpdump -i etho0 -w /tmp/traffic.pcap`
-
-Then, in another terminal: `curl -u ctfuser:Winter2026PcapPass! http://127.0.0.1/secret/flag.txt`
-
-Stop tcpdump and reload Apache2
-
-Then move the pcap where user eleven can find it: `mv /tmp/traffic.pcap /home/eleven/traffic.pcap`
-
-`chown eleven:eleven traffic.pcap`
-
-`chmod 644 traffic.pcap`
+I then stopped the capture and set the permission of traffic5.pcap using `chmod 644 traffic5.pcap`
 
 Now, using wireshark the user can find the password in the response body 
 
