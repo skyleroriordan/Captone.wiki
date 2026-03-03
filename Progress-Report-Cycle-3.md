@@ -13,7 +13,7 @@ For this challenge, I created 5 .txt files containing links to different sites. 
 
 <img src="https://github.com/user-attachments/assets/743badee-1213-4e72-8b38-ba76141196af" alt="IMG_6825" width="400">
 
-The text file shows that there is a apache server running on the attacker's box,x which contains a hints page as well as the password
+The text file shows that there is a apache server running on the attacker's box which contains a hints page as well as the password
 
 <img src="https://github.com/user-attachments/assets/a7ea435d-f090-4885-b026-b6c82d1060e6" alt="IMG_6827" width="400">
 
