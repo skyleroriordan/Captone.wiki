@@ -27,7 +27,7 @@ Then set up a simple HTTP server to leak the cleartext password. `mkdir /tmp/web
 
 Then on another terminal, I ran `curl http://localhost:8080`
 
-I then stopped the capture and set the permission of traffic5.pcap using `chmod 644 traffic5.pcap`
+I then stopped the capture and set the permission of traffic9.pcap using `chmod 644 traffic9.pcap`
 
 Now, using wireshark the user can find the password in the response body.
 
