@@ -21,12 +21,7 @@ The text file shows that there is a apache server running on the attacker's box 
 
 
 ### Challenge Twelve
-To deploy this challenge, I first started the capture using `tcpdump -i eth0 -w traffic5.pcap`
-
-<img src="https://github.com/user-attachments/assets/b91ac900-5376-44a0-ad9d-0810dd63aa2f" alt="IMG_6832" width="400">
-
-
-I then generated some normal traffic: `curl http://example.com`, `ping google.com`, `wget http://neverssl.com`
+To deploy this challenge, I first started the capture using `tcpdump -i lo-w traffic9.pcap`
 
 Then set up a simple HTTP server to leak the cleartext password. `mkdir /tmp/web` `cd /tmp/web` `echo 'Password: CorrectHorseBatteryStaple42!' > index.html` `python3 -m http.server 8080`
 
@@ -34,7 +29,10 @@ Then on another terminal, I ran `curl http://localhost:8080`
 
 I then stopped the capture and set the permission of traffic5.pcap using `chmod 644 traffic5.pcap`
 
-Now, using wireshark the user can find the password in the response body 
+Now, using wireshark the user can find the password in the response body.
+
+<img src="https://github.com/user-attachments/assets/151e1473-4b85-4525-80cc-21bd5add0613" alt="IMG_6833" width="400">
+
 
 ### Challenge Thirteen
 For the final challenge, I created a file called note.txt that contains a simple A1Z26 cypher, which, when decoded, reads "Admins always forget what they type."
