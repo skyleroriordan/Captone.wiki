@@ -17,3 +17,5 @@ Welcome to the wiki for our Capstone project
 [Presentation 1](https://github.com/skyleroriordan/Captone/wiki/Presentation-1)
 
 [Progress Report Cycle 3](https://github.com/skyleroriordan/Captone/wiki/Progress-Report-Cycle-3)
+
+[Preliminary Findings & Results Skeleton](https://github.com/skyleroriordan/Captone/wiki/Preliminary-Findings-&-Results-Skeleton)
