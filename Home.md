@@ -19,3 +19,7 @@ Welcome to the wiki for our Capstone project
 [Progress Report Cycle 3](https://github.com/skyleroriordan/Captone/wiki/Progress-Report-Cycle-3)
 
 [Preliminary Findings & Results Skeleton](https://github.com/skyleroriordan/Captone/wiki/Preliminary-Findings-&-Results-Skeleton)
+
+[Midterm Presentation](https://github.com/skyleroriordan/Captone/wiki/Midterm-Presentation)
+
+[Progress Report 4](https://docs.google.com/document/d/1m3oTAV6DT7lZTl6jcK-F2MqYWd9JTquA1h83oNTV4Lg/edit?usp=sharing)
