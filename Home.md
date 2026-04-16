@@ -27,3 +27,5 @@ Welcome to the wiki for our Capstone project
 [Progress Report Cycle 5](https://github.com/skyleroriordan/Captone/wiki/Progress-Report-Cycle-5)
 
 [Presentation 2](https://github.com/skyleroriordan/Captone/wiki/Presentation-2)
+
+[Final Paper](https://github.com/skyleroriordan/Captone/wiki/Final-Paper)
